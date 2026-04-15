@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Brain Test Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="login-screen" class="screen active">
+        <div class="glass-panel">
+            <div class="logo-area">
+                <i class="fa-solid fa-brain brain-icon"></i>
+                <h1>Brain Test</h1>
+                <p>Train Your Mind</p>
+            </div>
+            <div class="input-group">
+                <input type="text" id="player-name" placeholder="Enter your name..." autocomplete="off">
+            </div>
+            <button id="start-btn" onclick="startGame()">Start Game <i class="fa-solid fa-play"></i></button>
+        </div>
+    </div>
+
+    <div id="game-screen" class="screen">
+        <div class="game-container">
+            <header class="game-header">
+                <div class="left-controls">
+                    <button class="icon-btn"><i class="fa-solid fa-gear"></i></button>
+                    <button class="icon-btn"><i class="fa-solid fa-ellipsis"></i></button>
+                </div>
+                <h2 id="level-display">LEVEL 1</h2>
+                <div class="right-controls">
+                    <button class="icon-btn hint-btn">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </button>
+                </div>
+            </header>
+
+            <main class="game-board">
+                <h3 id="question-text">Welcome! Loading...</h3>
+                
+                <div id="interactive-area">
+                    </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
